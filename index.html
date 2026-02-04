@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="light">
+    <div class="clock-container">
+      <div class="time" id="time">00:00:00</div>
+      <div class="date" id="date">Loading...</div>
+
+      <div class="toggle-container">
+        <span class="toggle-label">☀️ Light</span>
+        <div class="toggle-switch" onclick="toggleTheme()">
+          <div class="toggle-slider"></div>
+        </div>
+        <span class="toggle-label">🌙 Dark</span>
+      </div>
+    </div>
+  </body>
+</html>
